@@ -1,0 +1,302 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: rgb(26, 26, 26);
+  color: white;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  padding: 0 2rem;
+  background-color: rgb(18, 18, 18);
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+.current-stats {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.current-stats p {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.difficulty,
+.mode {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.difficulty h2,
+.mode h2 {
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  color: rgb(200, 200, 200);
+  border-radius: 10px;
+  padding: 0.25em;
+  margin: 0.25em;
+  cursor: pointer;
+}
+
+label span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 0.35em 0.7em;
+  transition: border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+label input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+label input:checked + span {
+  color: #70d6ff;
+  border-color: #70d6ff;
+  box-shadow: 0 0 0 3px rgba(112, 214, 255, 0.25);
+}
+
+label:hover span {
+  border-color: #8dd7ff;
+}
+
+.linea {
+  border: 0.25px solid #414040;
+  margin: 1rem 0;
+}
+
+#master {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.start-background {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 2rem;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.texto-fondo {
+  position: absolute;
+  inset: 0;
+  color: rgb(200, 200, 200);
+  padding: 2rem;
+  border-radius: 20px;
+  text-align: justify;
+  font-size: 1rem;
+  opacity: 0.24;
+  background: rgba(255, 255, 255, 0.02);
+  filter: blur(6px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.challenge-text {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 1.25rem;
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.05);
+  max-width: 100%;
+  min-height: 220px;
+}
+
+#start-section,
+#test-complete,
+#text-section {
+  width: 100%;
+}
+
+#start-section {
+  position: relative;
+  z-index: 2;
+}
+
+#start-section,
+#test-complete {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+#start-section.hidden,
+#test-complete.hidden,
+#text-section.hidden {
+  display: none;
+}
+
+#text-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.text-display {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+  max-width: 100%;
+  text-align: left;
+  padding: 1rem;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+#input-area {
+  width: 100%;
+  min-height: 200px;
+  font-size: 1rem;
+  padding: 1rem;
+  border: 1px solid #333;
+  border-radius: 10px;
+  resize: none;
+  background-color: rgba(255, 255, 255, 0.04);
+  color: white;
+}
+
+button {
+  padding: 0.75em 1.5em;
+  background-color: rgb(83, 168, 238);
+  border-radius: 10px;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgba(83, 168, 238, 0.9);
+}
+
+.correct {
+  color: #8ce99a;
+}
+
+.incorrect {
+  color: #ff6b6b;
+  background-color: rgba(255, 0, 0, 0.08);
+}
+
+.current {
+  background-color: rgba(112, 214, 255, 0.15);
+}
+
+.result-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.result-card {
+  flex: 1 1 180px;
+  min-width: 180px;
+  padding: 1rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.card-label {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  color: rgb(180, 180, 180);
+}
+
+.card-value {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.attribution {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media (max-width: 900px) {
+  body {
+    padding: 0 1rem;
+  }
+
+  .stats {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .current-stats {
+    flex-wrap: wrap;
+  }
+}

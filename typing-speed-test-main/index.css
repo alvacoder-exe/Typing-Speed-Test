@@ -1,0 +1,189 @@
+* {
+    padding: 0;
+    margin: 0;
+    background-color: rgb(26, 26, 26);
+    color: white;
+}
+
+body {
+    padding: 0 5rem;
+    margin: 1em;
+}
+/* h1 a la izquierda cual logo, personal best a la derecha como contador*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 3rem;
+    gap: 20vw;
+}
+
+.current-stats {
+    display: flex;
+    justify-content: space-between;    
+}
+
+.current-stats p {
+    margin: 0 1em;
+    font-size: 1.2rem;
+}
+
+
+
+
+.difficulty {
+    display: flex;
+    align-items: center;
+}
+.mode {
+    display: flex;
+    align-items: center;
+}
+
+.texto-fondo {
+
+    color: rgb(200, 200, 200);
+    padding: 1em;
+    border-radius: 10px;
+    max-width: 80%;
+    margin: auto;
+    text-align: justify;
+    font-size: 2rem;
+    opacity: 5%;
+}
+
+#master {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+label {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    color: rgb(200, 200, 200);
+    border-radius: 10px;
+    padding: 0.25em;
+    margin: 0.25em;
+    cursor: pointer;
+}
+
+label span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 0.35em 0.7em;
+    transition: border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+label input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+label input:checked + span {
+    color: #70d6ff;
+    border-color: #70d6ff;
+    box-shadow: 0 0 0 3px rgba(112, 214, 255, 0.25);
+}
+
+label:hover span {
+    border-color: #8dd7ff;
+}
+.wpm-num {
+  color: lightblue;
+}
+.linea {
+    border: 0.25px solid #414040;
+}
+
+
+
+#start-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5vh;
+    position: absolute;
+}
+
+#start-section button {
+    padding: 0.5em 1.5em;
+    background-color: rgb(83, 168, 238);
+    border-radius: 10px;
+    border: none;
+}
+
+#start-section button:hover {
+    background-color: rgb(83, 168, 238, 0.8);
+    cursor: pointer;
+}
+
+#test-complete {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5vh;
+}
+
+.footer {
+    display: flex;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5vh;
+}
+
+#text-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5vh;
+}
+
+#text-display {
+    font-size: 1.2em;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    max-width: 80%;
+    text-align: left;
+}
+
+#input-area {
+    width: 80%;
+    height: 200px;
+    font-size: 1em;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: none;
+}
+
+.correct {
+    color: green;
+}
+
+.incorrect {
+    color: red;
+    background-color: rgba(255, 0, 0, 0.1);
+}
+
+.current {
+    background-color: lightblue;
+}
